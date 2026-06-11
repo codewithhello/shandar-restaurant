@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "react-toastify/dist/ReactToastify.css";
+
+@layer base {
+  body {
+    font-family: 'Outfit', sans-serif;
+  }
+}
